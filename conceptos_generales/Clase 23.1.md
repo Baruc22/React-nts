@@ -1,0 +1,14 @@
+____
+El problema de la gestión de estado de la aplicación se presenta cuando existe una gran cantidad de componentes y el paso de parámetros entre ellos se vuelve tedioso, por ejemplo, en la siguiente imagen se ilustra una estructura de tres niveles de componentes donde, para actualizar el nombre de usuario a partir de un input que se encuentra en el componente naranja y mostrarlo en el componente rojo. El flujo de la información tendrá que ir primero hasta el componente padre (azul), es decir, recorrer los tres niveles hacia arriba a partir del componente con el input y después regresar tres niveles hacia abajo para ser mostrado en el componente rojo.
+
+![problema de gestión de estado en una APP](img/problemaGestionEstado.png)
+
+### Redux
+
+<code style="color: #0ad1b8">Redux</code> esta compuesto esencialmente de los siguientes elementos.
+* <code style="color: #0ad1b8">Store</code> es donde almacenamos los diferentes estados de la aplicación. es decir, cualquier lista, objeto, información. Lo que se recomienda es crear estados "pequeños" que estén "relacionados". Por ejemplo en la imagen se muestra el estado de un usuario con información que puede ser recurrente en la aplicación. Otro ejemplo puede ser el estado de la tareas. Todo esto conforma el estado global de la aplicación.
+* <code style="color: #0ad1b8">Root Reducer</code> es un conjunto de funciones que están compuestas por un estado inicial y que a partir de acciones devuelven un estado nuevo, básicamente funciones con un <code style="color: #0ad1b8">switch-case</code>. Por ejemplo, dentro se tendría un estado como el <code style="color: #0ad1b8">useState</code> y estará gestionado por una función, un <code style="color: #0ad1b8">swith-case</code>, que escuchara todas las acciones que puede realizar un usuario o las acciones que se pueden realizar sobre un estado de usuario. Lo que siempre hacen los <code style="color: #0ad1b8">reducer</code> es recibir una acción y evalúan el tipo y a través del contenido que incluye la acción generan un nuevo estado, de forma que todos los componentes que están leyendo el <code style="color: #0ad1b8">userState</code> se actualizan automáticamente.
+* <code style="color: #0ad1b8">Actions</code> son objetos con tipo y contenido, el tipo es un <code style="color: #0ad1b8">string</code> y el contenido puede ser cualquier cosa. El <code style="color: #0ad1b8">reducer</code> a partir del <code style="color: #0ad1b8">type</code> (tipo) y <code style="color: #0ad1b8">payload</code> (contenido) genera un nuevo estado y actualiza.
+El componente A lanza una acción, esa acción es escuchada por el <code style="color: #0ad1b8">root reducer</code> y gestionada por el <code style="color: #0ad1b8">reducer</code> que le corresponde y a partir de eso se genera un nuevo estado. El componente que por ejemplo pinta la lista de tareas, escucha o lee los cambios y se actualiza.
+
+![Conceptos básicos de redux](img/conceptosBacicosRedux.png)

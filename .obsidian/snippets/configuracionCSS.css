@@ -1,0 +1,9 @@
+/* Clase personalizada para texto en Courier New */
+.courier-text {
+    font-family: 'Courier New', monospace;
+}
+
+/* Clase personalizada para texto en Times New Roman */
+.times-text {
+    font-family: 'Times New Roman', serif;
+}

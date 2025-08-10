@@ -1,0 +1,5 @@
+___
+
+1. <code style="color: #0ad1b8">node-sass</code> permite usar archivos <code style="color: #0ad1b8">scss</code> y <code style="color: #0ad1b8">sass</code> dentro de nuestro proyecto. La diferencia entre <code style="color: #0ad1b8">scss</code> y <code style="color: #0ad1b8">sass</code> es básicamente la sintaxis, el primero ocupa sintaxis de <code style="color: #0ad1b8">css</code> y <code style="color: #0ad1b8">sass</code> ocupa una identación parecida a la de Python.
+2. ¿Como se inyecta un estilo concreto nuestra aplicación?. Para empezar hay que saber que los estilos se van heredando hacia los componentes inferiores, por eso hay que tener cuidado en su definición y en como se especifican para que no se sobrepongan.
+3. Los estilos aplicados de forma directa a los componentes tienen mayor prioridad que los que hereda de un componente superior. De esta forma es como se puede ser más especifico a la hora de aplicarlos a un componente.

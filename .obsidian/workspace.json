@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "46e765d57595e23c",
+    "type": "split",
+    "children": [
+      {
+        "id": "545fa7ca4c30a9c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8ebb3235a2f99f91",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CURSO DE REACT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CURSO DE REACT"
+            }
+          },
+          {
+            "id": "d399e59f36c8c44b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clases/Repaso con procesos asíncronos en ReactJS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Repaso con procesos asíncronos en ReactJS"
+            }
+          },
+          {
+            "id": "191c7600847dbc37",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conceptos_generales/Clase 19.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clase 19"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3e993e8d87c0a86b",
+    "type": "split",
+    "children": [
+      {
+        "id": "e7381eff037fd610",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2909617438d82030",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "b28788992f878ae1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "485420b737af7cb7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200.5
+  },
+  "right": {
+    "id": "cdbc233654987d56",
+    "type": "split",
+    "children": [
+      {
+        "id": "21c8c8a7ac524e0e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "120131a594ee0ca8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "conceptos_generales/Clase 4.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Clase 4"
+            }
+          },
+          {
+            "id": "8a834f54db170fad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "conceptos_generales/Clase 4.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Clase 4"
+            }
+          },
+          {
+            "id": "ff7f5014548f8d67",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e785f547ce534cbf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "conceptos_generales/Clase 4.md"
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Clase 4"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "191c7600847dbc37",
+  "lastOpenFiles": [
+    "Clases/Repaso con procesos asíncronos en ReactJS.md",
+    "CURSO DE REACT.md",
+    "Extras.md",
+    "Clases/Entendiendo el problema de la gestión del estado de aplicación (parte 1).md",
+    "conceptos_generales/Clase 23.1.md",
+    "img/reduxDevTools.png",
+    "img/Captura de pantalla de 2025-03-20 18-44-33.png",
+    "img/conceptosBacicosRedux.png",
+    "img/Captura de pantalla de 2025-03-20 16-42-21.png",
+    "Clases/Avance 7 en el proyecto final.md",
+    "img/problemaGestionEstado.png",
+    "img/Captura de pantalla de 2025-03-20 15-02-49.png",
+    "Clases/Entendiendo el sistema de enrutado de React JS.md",
+    "Clases/Avance 6 en el proyecto final.md",
+    "Clases/Introducción a React JS.md",
+    "conceptos_generales/Clase 22.md",
+    "Clases/Realizando peticiones HTTP con Axios.md",
+    "Sin título.md",
+    "Clases/Realizando peticiones HTTP con Fetch.md",
+    "conceptos_generales/Clase 19.md",
+    "img/promises.png",
+    "Clases/Aplicando renderizado condicional a la aplicación.md",
+    "Clases/Avance 5 en el proyecto final.md",
+    "Clases/Gestión avanzada de rutas en ReactJS.md",
+    "conceptos_generales/Clase 15.md",
+    "conceptos_generales/Clase 14.md",
+    "Clases/Formularios en ReactJS.md",
+    "Clases/Avance 4 en el proyecto final.md",
+    "conceptos_generales/Clase 13.md",
+    "conceptos_generales/Clase 12.md",
+    "Clases/Buenas prácticas de estructuración de proyectos.md",
+    "Clases/Depuración del código en proyectos ReactJS.md",
+    "conceptos_generales/Clase 11.md",
+    "img/modelo-MVC.png",
+    "img/supervisor.png",
+    "img/procesoDepuracion.png",
+    "scripts/Clase_1_y_2/greetingF.jsx",
+    "scripts/Clase_1_y_2/greeting.jsx",
+    "scripts/Clase_1_y_2/App.js",
+    "scripts/Clase_1_y_2",
+    "scripts/Clase_3",
+    "Clases",
+    "conceptos_generales",
+    "scripts/App.js",
+    "App.js",
+    "scripts/greetingF.jsx",
+    "Sin título.canvas"
+  ]
+}

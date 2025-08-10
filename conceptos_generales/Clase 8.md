@@ -1,0 +1,5 @@
+___
+1. Se recomienda no utilizar directamente las funciones en los eventos, ya que, al hacer esto se ejecutaría inmediatamente y si la función recibe algún parámetro pero aun no esta disponible o tiene un valor nulo, al ejecutarse inmediatamente generaría un error. Por lo tanto es mejor manejar la función dentro de una función anónima en el evento.
+2. Uso de <code style="color: #0ad1b8">useRef</code> para hacer referencia a elementos en el HTML de <code style="color: #0ad1b8">.jsx</code> de una forma sencilla.
+3. Los <code style="color: #0ad1b8">props</code> pueden ser textos, números, booleanos, objetos, funciones que permiten ejecutar bloques de código (funciones) en componentes de jerarquía superiores.
+4. Los eventos inician con <code style="color: #0ad1b8">"on"</code> y se pueden declarar lo que deben ejecutar a través de funciones anónimas (cuando se pasan parámetros), o también ejecutar una función que ya se tiene declarada o que no requiera parámetros.

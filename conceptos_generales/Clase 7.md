@@ -1,0 +1,10 @@
+____
+1. Para utilizar los estilos dentro de los componentes se ocupa <code style="color: #0ad1b8">ClassName</code>.
+2. Al usar <code style="color: #0ad1b8">col-12</code> se indica que el elemento ocupara todo el ancho disponible y tenerlo seccionado en 12 columnas.
+3. <code style="color: #0ad1b8">p-3</code> se refiere al **pading** con un tamaño de 3.
+4. <code style="color: #0ad1b8">data-mdb-perfect-scrollbar='true'</code> sirve para que se haga un ==scroll== si son muchas tareas.
+5. <code style="color: #0ad1b8">th</code> en HTML se utiliza dentro de una tabla para definir una **celda de encabezado**. Generalmente, estas celdas se encuentran en la primera fila (encabezados de columnas) o en la primera columna (encabezados de filas) de una tabla y suelen contener información que describe el contenido de las demás celdas de la tabla.
+6. <code style="color: #0ad1b8">thead</code> en HTML se utiliza para agrupar las celdas de encabezado de una tabla. Es especialmente útil para separar visual y semánticamente los encabezados del contenido del cuerpo de la tabla, lo que mejora la estructura y la accesibilidad.
+7. <code style="color: #0ad1b8">td</code> en HTML se utiliza para definir una **celda de datos** dentro de una tabla. Estas celdas contienen el contenido principal de la tabla, como texto, imágenes, enlaces o cualquier otro tipo de datos.
+8. <code style="color: #0ad1b8">fw-normal</code> clase de bootstrap que nos permite saber si queremos poner a todo lo que hay adentro un peso especifico a las palabras.
+9. En un ==bucle== para renderizar una lista de componentes es importante el parámetro <code style="color: #0ad1b8">key</code>, con que el react identifica si algún componente de la lista fue modificado y actualizar la vista. Por ejemplo se puede ocupar como parámetro <code style="color: #0ad1b8">key</code> el indice de la lista de componentes, así, por ejemplo al usar la función map, se pasaría el elemento y el indice del elemento.
